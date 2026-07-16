@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    color: white;
+}
+.input{
+    width: 300px;
+    height: 50px;
+    position: relative;
+}
+.wrt{
+position: absolute;
+right: 10px;
+}
+.dsa{
+    background-image: url('./slider2\ 2.png');
+    width: 100%;
+    height: 340px;
+    background-size: cover;
+}
+
+.box{
+    width: 290px;
+    height: 302px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+.but{
+width: 110px;
+height: 55px;
+background-color: #76B900;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.butd{
+width: 233px;
+height: 65px;
+background-color: #76B900;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+footer{
+    width: 100%;
+    height: 250px;
+    background-color: white;
+}
